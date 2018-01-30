@@ -3,23 +3,23 @@ In order to operate the Linear Actuator, we treated it as a servo object. To dec
 
 **Note: The year that we first used the linear actuator(2018 AKA the year this wiki was created), we used it for a claw to grab objects which is why in the source code the class files are under the name of claw command than things of that nature.**
 
-## LinearActuatorSubsystem.java
+## ClawSubsystem.java
 
 ### Var
 ```Java
-public Servo LinearActuator = new Servo(RobotMap.CLAW_PORT);
+public Servo clawActuator = new Servo(RobotMap.CLAW_PORT);
 ```
 This creates a new servo object in which we can extend/contract the linear actuator. The input for declaring a servo object is a port(as int) from the PWM pins.
 
 ### Use LinearActuator
 ```Java
-    public void actuate(double distance) {
+    public void actuateClaw(double distance) {
     	clawActuator.set(distance);
     }
 ```
 Here we set the servo object to the defined distance called by the ClawCommand. It is called each time the `execute()` method is called in the ClawCommand.
 
-## LinearActuatorCommand.java
+## ClawCommand.java
 ### SetBounds
 ```Java
 Robot.clawSubsystem.clawActuator.setBounds(2.0, 2.0, 1.5, 1.0, 1.0);
@@ -53,6 +53,8 @@ Finally, call your actuation method and set the distance based off wether or not
 
 ## Wiring
 The linear actuator plugs directly into the PWM ports on the roboRIO. 
+
+![](https://lh3.googleusercontent.com/kY01Ubkt8jJ0Jsyo3_LWFKT4aDj68mTRrvDhOIoUQX2PjnRU5D0UJq7-oKMVbPPlMH3wOogMUuFHBgpCMV4v=w1366-h613-rw)
 
 ## Important Links:
 * ClawCommand.java: https://github.com/Barlow-Robotics/BarlowRobotics-2018-Code/blob/master/src/org/usfirst/frc/team4572/robot/commands/ClawCommand.java
