@@ -91,5 +91,10 @@ This method just gets the distance in Centimeters and converts it to Inches.
 
 
 ## Important Links:
-Datasheet for LIDAR: https://static.garmin.com/pumac/LIDAR_Lite_v3_Operation_Manual_and_Technical_Specifications.pdf
-Datasheet for RoboRIO: http://www.ni.com/pdf/manuals/374474a.pdf#page=8
+* Datasheet for LIDAR: https://static.garmin.com/pumac/LIDAR_Lite_v3_Operation_Manual_and_Technical_Specifications.pdf
+
+* Datasheet for RoboRIO: http://www.ni.com/pdf/manuals/374474a.pdf#page=8
+
+* LIDARCommand.java: https://github.com/Barlow-Robotics/BarlowRobotics-2018-Code/blob/master/src/org/usfirst/frc/team4572/robot/commands/LIDARCommand.java
+
+* LIDARSubsystem.java: https://github.com/Barlow-Robotics/BarlowRobotics-2018-Code/blob/master/src/org/usfirst/frc/team4572/robot/subsystems/LIDARSubsystem.java
