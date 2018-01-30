@@ -1,5 +1,5 @@
 # The Claw
-In order to operate the Linear Actuator, we treated it as a servo object. To declare it, go to your subsystem (in our case, the claw subsystem) and declare a new Servo.
+In order to operate the Linear Actuator(which is how we control the claw), we treated it as a servo object. To declare it, go to your subsystem (in our case, the claw subsystem) and declare a new Servo.
  
 ![](https://camo.githubusercontent.com/710542b9e4b4a541df28c175f7ed2320900edaf0/68747470733a2f2f322e62702e626c6f6773706f742e636f6d2f2d392d4d6e354d527a7470592f55674f674750644f6c6e492f41414141414141414355452f59372d6f4e424b6a4534592f73313630302f636c61772e6a7067)
 
