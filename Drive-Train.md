@@ -1,4 +1,3 @@
-# Drive Train
 
 ## Coding
 We made use of WPILib's mecanum drive class, and included a subsystem and command. In order to declare a mecanum drive, go to your Drive Subsystem and declare it, first as a variable and then in a method, which you will execute in the Drive Command. 
