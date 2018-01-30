@@ -1,24 +1,25 @@
 ## Overview
 In order to operate the Linear Actuator, we treated it as a servo object. To declare it, go to your subsystem (in our case, the claw subsystem) and declare a new Servo.
-s
 
-## ClawSubsystem.java
+**Note: The year that we first used the linear actuator(2018 AKA the year this wiki was created), we used it for a claw to grab objects which is why in the source code the class files are under the name of claw command than things of that nature.**
+
+## LinearActuatorSubsystem.java
 
 ### Var
 ```Java
-public Servo clawActuator = new Servo(RobotMap.CLAW_PORT);
+public Servo LinearActuator = new Servo(RobotMap.CLAW_PORT);
 ```
 This creates a new servo object in which we can extend/contract the linear actuator. The input for declaring a servo object is a port(as int) from the PWM pins.
 
-### Activate claw
+### Use LinearActuator
 ```Java
-    public void actuateClaw(double distance) {
+    public void actuate(double distance) {
     	clawActuator.set(distance);
     }
 ```
 Here we set the servo object to the defined distance called by the ClawCommand. It is called each time the `execute()` method is called in the ClawCommand.
 
-## ClawCommand.java
+## LinearActuatorCommand.java
 ### SetBounds
 ```Java
 Robot.clawSubsystem.clawActuator.setBounds(2.0, 2.0, 1.5, 1.0, 1.0);
