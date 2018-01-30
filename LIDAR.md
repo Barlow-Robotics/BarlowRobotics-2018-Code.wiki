@@ -16,13 +16,12 @@ We coded it for PWM input, more specifically, the DIO pins on the roboRIO.
 ```Java
     private static final int CALIBRATION_OFFSET = -10;
     private Counter counter;
-    private int printedWarningCount = 5;
 ```
 The **CALIBRATION_OFFSET** is a integer that we use to offset the readings of the LIDAR. In the model that we got, by default the sensor was reading distances as being 10 cm further. This is why we have it set to -10;
 
 The **Counter** is the Object that reads the data sent by the LIDAR over the DIO. Here is the link to the [JavaDoc](http://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/Counter.html).
 
-### Initilizer
+### Initializer
 
 ```Java
     public void initLIDAR(DigitalSource source) {
@@ -64,6 +63,7 @@ This just initializes the counter object on the inputed source.
 ```
 **Params:**
 rounded: Get distance in Centimeters as rounded to the nearest tenth?
+
 **Returns:**
 The Distance reading from LIDAR in Centimeters
 
@@ -83,6 +83,7 @@ This is the base method in which every other method is based off(besides the ini
 ```
 **Params:**
 rounded: Get distance in Inches as rounded to the nearest tenth?
+
 **Returns:**
 The Distance reading from LIDAR in Inches
 
