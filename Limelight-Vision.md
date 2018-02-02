@@ -78,7 +78,7 @@ public void switchCamera() {
 		}
 ```
 ### Configuring and Accessing Limelight
-To configure your limelight, connect to your radio (with your limelight plugged in) and open the link [limelight.local:5801](limelight.local:5801). Go to "networking" tab and input team number. SET IP ADDRESS TO STATIC! If you wish to modify the camera's filter, go to "Targeting" and modify parameters there. 
+To configure your limelight, connect to your radio (with your limelight plugged in) and open the link "[limelight.local:5801](limelight.local:5801)". Go to "networking" tab and input team number. SET IP ADDRESS TO STATIC! If you wish to modify the camera's filter, go to "Targeting" and modify parameters there. 
 For more in depth instructions on setting up your limelight: 
 [http://docs.limelightvision.io/en/latest/getting_started.html#networking](http://docs.limelightvision.io/en/latest/getting_started.html#networking)
 
