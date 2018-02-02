@@ -1,1 +1,2 @@
 # Coding
+In order to program the Limelight, we made use of the NetworkTable class in wpilib. In a network table, there are a set of changing variables, which can be accessed with getter methods. For more information about these variables, go to the [Limelight documentation](http://docs.limelightvision.io/en/latest/).
