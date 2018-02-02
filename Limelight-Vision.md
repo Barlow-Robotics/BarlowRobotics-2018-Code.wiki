@@ -67,3 +67,17 @@ public boolean getHasTarget() {
 		return pipeline;
 	}
 ```
+### Controlling The Limelight
+In order to change certain variables of the limelight, you must make a setter method and modify the CURRENT network table. For example: 
+```Java
+public void switchCamera() {
+		if(getCamMode() == 0) {
+			table.getEntry("camMode").setDouble(1);
+		}else if(getCamMode() == 1) {
+			table.getEntry("camMode").setDouble(0);
+		}
+```
+
+# Wiring
+Connect positive weildmuller port to a smaller wargo port on the PDP. Do the same with the negative. Then connect a 20A fuse for the wargo port, and plug an ethernet from the port on the limelight to the 18-24v POE ethernet on the radio. 
+![](https://lh4.googleusercontent.com/JIcn-7gRH_DUdmXseFaxs3uKstOlwGnD78dqwjocAhKuUJDkI9ne4RZ-xJkYx_59ytjsr7D6OtB9P0mdeMdK=w3200-h1472-rw)
