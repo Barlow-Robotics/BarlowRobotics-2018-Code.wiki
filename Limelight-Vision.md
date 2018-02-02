@@ -91,5 +91,7 @@ Connect positive weildmuller port to a smaller wargo port on the PDP. Do the sam
 
 # Important Links:
 Limelight Documentation: http://docs.limelightvision.io/en/latest/
+
 Limelight (Configuration): limelight.local:5801
+
 Limelight (Stream): limelight.local:5800
