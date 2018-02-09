@@ -54,7 +54,7 @@ Finally, call your actuation method and set the distance based off wether or not
 ## Wiring
 The linear actuator plugs directly into the PWM ports on the roboRIO. 
 
-![](https://lh3.googleusercontent.com/kY01Ubkt8jJ0Jsyo3_LWFKT4aDj68mTRrvDhOIoUQX2PjnRU5D0UJq7-oKMVbPPlMH3wOogMUuFHBgpCMV4v=w1366-h613-rw)
+![](https://i.imgur.com/undefined.jpg)
 
 ## Important Links:
 * ClawCommand.java: https://github.com/Barlow-Robotics/BarlowRobotics-2018-Code/blob/master/src/org/usfirst/frc/team4572/robot/commands/ClawCommand.java
