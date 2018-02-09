@@ -34,9 +34,9 @@ This inputs for the driveCartesian is the playstation Controllers' joystick Y Ax
 ## Wiring
 Plug each of your motors into motor controllers. These can be Sparks, Talons, Victors, etc. but be sure to include which you use in the code. Then plug the motor controllers into the PWM ports on the roboRIO. 
 
-![](https://lh5.googleusercontent.com/AvHqMRMMMa94q4JWRLfaIx0TosO2TIiBUv56EJat4tS8N8bIhKTUOV1PopEy-TN2GJUHAyTcR5jt_B9jIoFe=w1366-h613-rw)
+![](https://i.imgur.com/4r0pUoM.jpg)
 
-![](https://lh4.googleusercontent.com/pplaewCw-JIMUsFU9P6x2YoglvBXdSZNOhkm2HmXhua4anyX9RrwGHtE1-OyqgKQ4i7jJxZItnf4eW6Zkqmg=w1366-h613-rw)
+![](https://i.imgur.com/rertMXx.jpg)
 
 ## Important Links
 * Link to how to program mecanum drive: http://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/241862-driving-a-robot-using-mecanum-drive
