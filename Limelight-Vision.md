@@ -87,7 +87,7 @@ For more in depth instructions on modifying limelight vision:
 
 # Wiring
 Connect positive weildmuller port to a smaller wargo port on the PDP. Do the same with the negative. Then connect a 20A fuse for the wargo port, and plug an ethernet from the port on the limelight to the 18-24v POE ethernet on the radio. 
-![](https://imgur.com/a/mxt8d)
+![](https://i.imgur.com/3qgSONw.jpg)
 
 # Important Links:
 Limelight Documentation: http://docs.limelightvision.io/en/latest/
